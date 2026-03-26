@@ -20,6 +20,7 @@ To request access to the official course/exam portal, use this link:
 - **Japanese guide**: [`guide_ja.md`](./guide_ja.md)
 - **Russian guide**: [`guide_ru.md`](./guide_ru.MD)
 - **Chinese guide**: [`guide_zh.md`](./guide_zh.md)
+- **Portuguese (BR) guide**: [`guide_pt-br.md`](./guide_pt-br.md)
 
 
 ## PDF
